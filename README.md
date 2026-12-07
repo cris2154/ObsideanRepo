@@ -11,32 +11,34 @@ Las notas combinan:
 
 ---
 
-## 🗂️ ¿Cómo está organizado?
+## ¿Cómo está organizado?
 
 ```mermaid
 flowchart TD
-    A[📚 Repositorio de notas] --> B[📁 Tema 1]
-    A --> C[📁 Tema 2]
-    A --> D[📁 Tema ...]
+    A[Repositorio de notas] --> B[Tema 1]
+    A --> C[Tema 2]
 
-    B --> B1[📂 Sección A]
-    B --> B2[📂 Sección B]
+    B --> S1[Sección A]
+    B --> S2[Sección B]
 
-    B1 --> N1[📝 nota.md]
-    B1 --> N2[🎨 dibujo.excalidraw]
-    B2 --> N3[📝 nota.md]
+    S1 --> R[Recursos md]
+    R --> RA[Recurso A.md]
+    R --> RB[Recurso B.md]
+    S1 --> G[grafico.excalidraw]
 ```
 
 Ejemplo de carpetas:
 
 ```
-📚 Repositorio
-├── 📁 Tema/
-│   ├── 📂 Seccion/
-│   │   ├── 📝 nota.md
-│   │   └── 🎨 grafico.excalidraw
-│   └── 📂 Otra-seccion/
-└── 📄 README.md
+Repositorio/
+├── Tema 1/
+│   ├── Sección A/
+│   │   ├── Recursos md/
+│   │   │   ├── Recurso A.md
+│   │   │   └── Recurso B.md
+│   │   └── grafico.excalidraw
+│   └── Sección B/
+└── README.md
 ```
 
 ---
