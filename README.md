@@ -15,16 +15,32 @@ Las notas combinan:
 
 ```mermaid
 flowchart TD
-    A[Repositorio de notas] --> B[Tema 1]
-    A --> C[Tema 2]
+    A@{ shape: cyl, label: "Repositorio de notas" }
+    B@{ shape: st-rect, label: "Tema 1" }
+    C@{ shape: st-rect, label: "Tema 2" }
+    S1@{ shape: fr-rect, label: "Sección A" }
+    S2@{ shape: fr-rect, label: "Sección B" }
+    R@{ shape: docs, label: "Recursos md" }
+    RA@{ shape: doc, label: "Recurso A.md" }
+    RB@{ shape: doc, label: "Recurso B.md" }
+    G@{ shape: notch-rect, label: "grafico.excalidraw" }
 
-    B --> S1[Sección A]
-    B --> S2[Sección B]
+    A --> B & C
+    B --> S1 & S2
+    S1 --> R & G
+    R --> RA & RB
 
-    S1 --> R[Recursos md]
-    R --> RA[Recurso A.md]
-    R --> RB[Recurso B.md]
-    S1 --> G[grafico.excalidraw]
+    classDef repo fill:#1e3a5f,stroke:#0f1f33,color:#fff
+    classDef tema fill:#2e7d32,stroke:#1b4d1e,color:#fff
+    classDef seccion fill:#f9a825,stroke:#a86f00,color:#000
+    classDef recurso fill:#e3f2fd,stroke:#1e88e5,color:#000
+    classDef dibujo fill:#fce4ec,stroke:#d81b60,color:#000
+
+    class A repo
+    class B,C tema
+    class S1,S2 seccion
+    class R,RA,RB recurso
+    class G dibujo
 ```
 
 Ejemplo de carpetas:
