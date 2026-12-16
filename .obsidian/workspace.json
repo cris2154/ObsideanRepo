@@ -11,14 +11,12 @@
             "id": "03b1dcd77697d11e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "PostgreSQL/Copiar-base-de-Azure-a-local-3.md",
-                "mode": "source",
-                "source": false
+                "file": "PostgreSQL/img/01-flujo-general-copia.jpg"
               },
-              "icon": "lucide-file",
-              "title": "Copiar-base-de-Azure-a-local-3"
+              "icon": "lucide-image",
+              "title": "01-flujo-general-copia"
             }
           }
         ]
@@ -188,9 +186,16 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "03b1dcd77697d11e",
+  "active": "6f4928a3356d14b9",
   "lastOpenFiles": [
-    "README.md",
-    "Sin título.md"
+    "PostgreSQL/img/02-paso1-2-conexiones-verificacion.jpg",
+    "PostgreSQL/img/03-paso3-respaldo-pg-dump.jpg",
+    "PostgreSQL/img/04-paso4-5-restauracion-comparacion.jpg",
+    "PostgreSQL/img/05-paso6-7-8-reemplazo-rollback-limpieza.jpg",
+    "PostgreSQL/Copiar-base-de-Azure-a-local-3.md",
+    "PostgreSQL/img/01-flujo-general-copia.jpg",
+    "PostgreSQL/img",
+    "Sin título.md",
+    "README.md"
   ]
 }
