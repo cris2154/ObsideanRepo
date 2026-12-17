@@ -4,7 +4,7 @@ Lleva tu aplicación **Tauri v2** de prototipo a **software de escritorio instal
 
 > 🎨 **Tablero visual en Excalidraw (importa los 4 documentos en vivo):** [[Clase-09-Mapa-de-Estudio.excalidraw]]
 > 🧪 **Ejercicios prácticos (5 retos con pista y solución):** [[Ejercicios-Clase-09.md]]
-> ⬅️ **Clase anterior:** [[../Seccion-08-Escritorio-Tauri-Fundamentos/Clase-08-Escritorio-Tauri-Fundamentos.md|Sección 8 · Escritorio I (Tauri v2)]] · 🗺️ **Mapa general:** [[../Ruta-Completa-de-Rust.md|Ruta Completa de Rust (1–9)]]
+> ⬅️ **Clase anterior:** [[../Seccion-08-Escritorio-Tauri-Fundamentos/Clase-08-Escritorio-Tauri-Fundamentos.md|Sección 8 · Escritorio I (Tauri v2)]] · ➡️ **Siguiente bloque:** [[../Seccion-10-Backend-Tiempo-Real-gRPC-y-Async/Clase-10-Backend-Tiempo-Real-gRPC-y-Async.md|Sección 10 · Tiempo Real, gRPC y Async]] · 🗺️ [[../Ruta-Completa-de-Rust.md|Ruta Completa (1–15)]]
 
 ## Ruta de la clase
 

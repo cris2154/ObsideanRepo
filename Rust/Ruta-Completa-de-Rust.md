@@ -1,28 +1,29 @@
-# 🦀 Ruta Completa de Estudio de Rust (Secciones 1 a 9)
+# 🦀 Ruta Completa de Estudio de Rust (Secciones 1 a 15)
 
-Mapa maestro de todo tu temario de Rust en Obsidian: desde **Fundamentos** hasta **Microservicios en Producción (Axum + SQLx + Docker)** y **Aplicaciones de Escritorio Multiplataforma (Tauri v2 + SQLite)**.
+Mapa maestro de todo tu temario completo de Rust en Obsidian: **15 secciones**, **60 recursos técnicos**, **75 ejercicios con solución verificada**, **15 mapas interactivos en Excalidraw** y **90 diagramas minimalistas estilo pizarra sobre fondo negro**.
 
 ```mermaid
 flowchart TD
-    S1["01 · Fundamentos"] --> S2["02 · Estructuras y Abstracciones"]
-    S2 --> S3["03 · Lifetimes, Iteradores y Smart Pointers"]
-    S3 --> S4["04 · Concurrencia y Asincronía"]
-    S4 --> S5["05 · Producción y Proyecto CLI"]
-    S5 --> S6["06 · Microservicios I (Axum)"]
-    S6 --> S7["07 · Microservicios II (SQLx, JWT, Docker)"]
-    S5 --> S8["08 · Escritorio I (Tauri v2, IPC, Estado)"]
-    S8 --> S9["09 · Escritorio II (SQLite, Packaging, Proyecto)"]
+    B1["Bloque 1 · Núcleo de Rust (1–5)"] --> B2["Bloque 2 · Microservicios (6–7)"]
+    B1 --> B3["Bloque 3 · Escritorio Tauri v2 (8–9)"]
+    B2 --> B4["Bloque 4 · Cloud y Sistemas Distribuidos (10–12)"]
+    B4 --> B5["Bloque 5 · Web, WASM y Frontend Full-Stack (13–15)"]
+    B3 -.-> B5
 
     classDef core fill:#1e88e5,stroke:#0d47a1,color:#fff
     classDef micro fill:#7c3aed,stroke:#4c1d95,color:#fff
     classDef desk fill:#2e7d32,stroke:#1b5e20,color:#fff
+    classDef cloud fill:#ea580c,stroke:#9a3412,color:#fff
+    classDef web fill:#0891b2,stroke:#155e75,color:#fff
 
-    class S1,S2,S3,S4,S5 core
-    class S6,S7 micro
-    class S8,S9 desk
+    class B1 core
+    class B2 micro
+    class B3 desk
+    class B4 cloud
+    class B5 web
 ```
 
-## Bloques del Curso
+---
 
 ### Bloque 1 · Núcleo de Rust (Secciones 1–5)
 
@@ -47,3 +48,19 @@ flowchart TD
 |---|---|---|---|
 | **08 · Escritorio I (Tauri v2, IPC, Estado)** | [[Seccion-08-Escritorio-Tauri-Fundamentos/Clase-08-Escritorio-Tauri-Fundamentos.md\|Clase 8]] | [[Seccion-08-Escritorio-Tauri-Fundamentos/Clase-08-Mapa-de-Estudio.excalidraw\|Mapa 8]] | [[Seccion-08-Escritorio-Tauri-Fundamentos/Ejercicios-Clase-08.md\|Ejercicios 8]] |
 | **09 · Escritorio II (SQLite, Packaging, Proyecto)** | [[Seccion-09-Escritorio-Tauri-Produccion-y-Proyecto/Clase-09-Escritorio-Tauri-Produccion-y-Proyecto.md\|Clase 9]] | [[Seccion-09-Escritorio-Tauri-Produccion-y-Proyecto/Clase-09-Mapa-de-Estudio.excalidraw\|Mapa 9]] | [[Seccion-09-Escritorio-Tauri-Produccion-y-Proyecto/Ejercicios-Clase-09.md\|Ejercicios 9]] |
+
+### Bloque 4 · Backend, Cloud y Sistemas Distribuidos (Secciones 10–12)
+
+| Sección | Índice | Mapa Excalidraw | Ejercicios (5 retos) |
+|---|---|---|---|
+| **10 · Tiempo Real, gRPC y Async Profundo** | [[Seccion-10-Backend-Tiempo-Real-gRPC-y-Async/Clase-10-Backend-Tiempo-Real-gRPC-y-Async.md\|Clase 10]] | [[Seccion-10-Backend-Tiempo-Real-gRPC-y-Async/Clase-10-Mapa-de-Estudio.excalidraw\|Mapa 10]] | [[Seccion-10-Backend-Tiempo-Real-gRPC-y-Async/Ejercicios-Clase-10.md\|Ejercicios 10]] |
+| **11 · Eventos (NATS/Kafka), Sagas y OpenTelemetry** | [[Seccion-11-Eventos-NATS-Kafka-y-Observabilidad/Clase-11-Eventos-NATS-Kafka-y-Observabilidad.md\|Clase 11]] | [[Seccion-11-Eventos-NATS-Kafka-y-Observabilidad/Clase-11-Mapa-de-Estudio.excalidraw\|Mapa 11]] | [[Seccion-11-Eventos-NATS-Kafka-y-Observabilidad/Ejercicios-Clase-11.md\|Ejercicios 11]] |
+| **12 · Proxies (Pingora), Sharding y Consenso Raft** | [[Seccion-12-Proxies-Redes-y-Sistemas-Distribuidos/Clase-12-Proxies-Redes-y-Sistemas-Distribuidos.md\|Clase 12]] | [[Seccion-12-Proxies-Redes-y-Sistemas-Distribuidos/Clase-12-Mapa-de-Estudio.excalidraw\|Mapa 12]] | [[Seccion-12-Proxies-Redes-y-Sistemas-Distribuidos/Ejercicios-Clase-12.md\|Ejercicios 12]] |
+
+### Bloque 5 · Web y Frontend Acelerado con Rust (Secciones 13–15)
+
+| Sección | Índice | Mapa Excalidraw | Ejercicios (5 retos) |
+|---|---|---|---|
+| **13 · WebAssembly (`wasm-bindgen`), React/Astro y Edge** | [[Seccion-13-WebAssembly-y-Aceleracion-Web/Clase-13-WebAssembly-y-Aceleracion-Web.md\|Clase 13]] | [[Seccion-13-WebAssembly-y-Aceleracion-Web/Clase-13-Mapa-de-Estudio.excalidraw\|Mapa 13]] | [[Seccion-13-WebAssembly-y-Aceleracion-Web/Ejercicios-Clase-13.md\|Ejercicios 13]] |
+| **14 · Frontend Full-Stack (Leptos y Dioxus)** | [[Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Clase-14-Frontend-FullStack-Leptos-y-Dioxus.md\|Clase 14]] | [[Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Clase-14-Mapa-de-Estudio.excalidraw\|Mapa 14]] | [[Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Ejercicios-Clase-14.md\|Ejercicios 14]] |
+| **15 · Plataforma Full-Stack Cloud + WASM (Final)** | [[Seccion-15-Plataforma-FullStack-Cloud-WASM/Clase-15-Plataforma-FullStack-Cloud-WASM.md\|Clase 15]] | [[Seccion-15-Plataforma-FullStack-Cloud-WASM/Clase-15-Mapa-de-Estudio.excalidraw\|Mapa 15]] | [[Seccion-15-Plataforma-FullStack-Cloud-WASM/Ejercicios-Clase-15.md\|Ejercicios 15]] |
