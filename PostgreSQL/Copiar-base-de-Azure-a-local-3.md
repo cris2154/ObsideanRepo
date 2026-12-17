@@ -6,6 +6,8 @@ Trae una copia de la base de producción (Azure) y reemplaza con ella la base `p
 - **La base local anterior no se borra.** Queda con otro nombre, por si hay que volver.
 - **Tiempo real (15/12/2026):** 4 min 30 s la descarga y 31 s la restauración. El archivo pesó 224 MB y la base, 2 GB.
 
+> 🎨 **Diagrama visual en Excalidraw (con las 5 imágenes importadas):** [[Flujo-Copiar-Azure-a-Local-3.excalidraw]]
+
 ## La idea
 
 1. `pg_dump` saca el respaldo de Azure a un archivo.

@@ -11,12 +11,28 @@
             "id": "03b1dcd77697d11e",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "PostgreSQL/img/01-flujo-general-copia.jpg"
+                "file": "Rust/Seccion-01-Fundamentos/Recursos-md/01-Entorno-y-Cargo.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "01-flujo-general-copia"
+              "icon": "lucide-file",
+              "title": "01-Entorno-y-Cargo"
+            }
+          },
+          {
+            "id": "ae9c02a83c1d420d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rust/Seccion-01-Fundamentos/Recursos-md/01-Entorno-y-Cargo.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01-Entorno-y-Cargo"
             }
           }
         ]
@@ -183,17 +199,28 @@
       "daily-notes:Abrir la nota de hoy": false,
       "templates:Insertar plantilla": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Crear nueva base": false
+      "bases:Crear nueva base": false,
+      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "6f4928a3356d14b9",
+  "active": "03b1dcd77697d11e",
   "lastOpenFiles": [
+    "Rust/Seccion-01-Fundamentos/Clase-01-Mapa-de-Estudio.excalidraw.md",
+    "Rust/Seccion-01-Fundamentos/Recursos-md/01-Entorno-y-Cargo.md",
+    "Rust/Seccion-01-Fundamentos/Recursos-md/02-Variables-Mutabilidad-y-Tipos.md",
+    "Rust/Seccion-01-Fundamentos/Recursos-md/04-Funciones-Control-y-Practica.md",
+    "Rust/Seccion-01-Fundamentos/Clase-01-Fundamentos-de-Rust.md",
+    "PostgreSQL/Copiar-base-de-Azure-a-local-3.md",
+    "PostgreSQL/Flujo-Copiar-Azure-a-Local-3.excalidraw.md",
+    "PostgreSQL/img/01-flujo-general-copia.jpg",
+    "Rust/Seccion-01-Fundamentos/Recursos-md/03-Ownership-y-Borrowing.md",
+    "Rust/Seccion-01-Fundamentos/Recursos-md",
+    "Rust/Seccion-01-Fundamentos",
+    "Rust",
     "PostgreSQL/img/02-paso1-2-conexiones-verificacion.jpg",
     "PostgreSQL/img/03-paso3-respaldo-pg-dump.jpg",
     "PostgreSQL/img/04-paso4-5-restauracion-comparacion.jpg",
     "PostgreSQL/img/05-paso6-7-8-reemplazo-rollback-limpieza.jpg",
-    "PostgreSQL/Copiar-base-de-Azure-a-local-3.md",
-    "PostgreSQL/img/01-flujo-general-copia.jpg",
     "PostgreSQL/img",
     "Sin título.md",
     "README.md"
