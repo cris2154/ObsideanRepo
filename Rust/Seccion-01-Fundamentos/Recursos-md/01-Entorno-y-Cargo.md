@@ -2,6 +2,8 @@
 
 Rust se apoya en ==🔵tres herramientas oficiales== que vienen juntas al instalarlo: ==🔵**`rustup`** (gestor de versiones), **`rustc`** (compilador) y **`cargo`** (gestor de proyectos, dependencias y compilación).==
 
+![Entorno, Toolchain y Cargo en Rust](../img/01-entorno-y-cargo.jpg)
+
 ## 1. Instalación y verificación rápida
 
 ```bash

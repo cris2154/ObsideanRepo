@@ -2,6 +2,8 @@
 
 Rust es un lenguaje **orientado a expresiones**: casi todos los bloques (`if`, `loop`, `match`, `{ ... }`) evalúan y devuelven un valor.
 
+![Funciones, Control de Flujo, Option y Result](../img/04-funciones-control-flujo.jpg)
+
 ## 1. Funciones: Sentencias vs Expresiones
 
 - Los parámetros y el tipo de retorno (`-> Tipo`) **siempre llevan tipo explícito**.

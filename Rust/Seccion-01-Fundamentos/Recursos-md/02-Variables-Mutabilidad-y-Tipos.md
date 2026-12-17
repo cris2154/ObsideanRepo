@@ -2,6 +2,8 @@
 
 En Rust, **todas las variables son inmutables por defecto**. Si algo va a cambiar de valor, debes declararlo de forma explícita con `mut`. Eso evita bugs silenciosos y facilita razonar sobre concurrencia.
 
+![Variables, Mutabilidad, Shadowing y Tipos](../img/02-variables-mutabilidad-tipos.jpg)
+
 ## 1. `let`, `let mut`, `const` y Shadowing
 
 ```rust
@@ -23,24 +25,24 @@ fn main() {
 
 ### Comparativa rápida
 
-| Forma | ¿Puede cambiar valor? | ¿Puede cambiar tipo? | ¿Cuándo conviene? |
-|---|---|---|---|
-| `let x = ...` | No | No | Valor por defecto en 90% de los casos |
-| `let mut x = ...` | Sí | No | Contadores, acumuladores, estado que muta |
-| `let x = ...` (shadowing) | Crea nueva variable | **Sí** | Transformar un valor paso a paso (ej. `&str` → `i32`) |
-| `const X: T = ...` | Nunca | No | Valores fijos conocidos en compilación |
+| Forma                     | ¿Puede cambiar valor? | ¿Puede cambiar tipo? | ¿Cuándo conviene?                                     |
+| ------------------------- | --------------------- | -------------------- | ----------------------------------------------------- |
+| `let x = ...`             | No                    | No                   | Valor por defecto en 90% de los casos                 |
+| `let mut x = ...`         | Sí                    | No                   | Contadores, acumuladores, estado que muta             |
+| `let x = ...` (shadowing) | Crea nueva variable   | **Sí**               | Transformar un valor paso a paso (ej. `&str` → `i32`) |
+| `const X: T = ...`        | Nunca                 | No                   | Valores fijos conocidos en compilación                |
 
 ## 2. Tipos de datos principales
 
 ### Tipos escalares (un solo valor)
 
-| Categoría | Tipos comunes | Ejemplo |
-|---|---|---|
-| Enteros con signo | `i8`, `i16`, `i32` (default), `i64`, `isize` | `let temp: i32 = -12;` |
-| Enteros sin signo | `u8`, `u16`, `u32`, `u64`, `usize` (índices) | `let edad: u8 = 25;` |
-| Flotantes | `f32`, `f64` (default) | `let precio: f64 = 19.95;` |
-| Booleano | `bool` | `let activo: bool = true;` |
-| Carácter Unicode | `char` (4 bytes, comillas simples) | `let icono: char = '🦀';` |
+| Categoría         | Tipos comunes                                | Ejemplo                    |
+| ----------------- | -------------------------------------------- | -------------------------- |
+| Enteros con signo | `i8`, `i16`, `i32` (default), `i64`, `isize` | `let temp: i32 = -12;`     |
+| Enteros sin signo | `u8`, `u16`, `u32`, `u64`, `usize` (índices) | `let edad: u8 = 25;`       |
+| Flotantes         | `f32`, `f64` (default)                       | `let precio: f64 = 19.95;` |
+| Booleano          | `bool`                                       | `let activo: bool = true;` |
+| Carácter Unicode  | `char` (4 bytes, comillas simples)           | `let icono: char = '🦀';`  |
 
 ### Tipos compuestos (varios valores)
 

@@ -2,6 +2,8 @@
 
 **Ownership** es la idea central de Rust: el compilador decide exactamente cuándo se libera la memoria en tiempo de compilación, **sin Garbage Collector** y sin `free()` manual.
 
+![Ownership, Move y Borrowing en Rust](../img/03-ownership-move-borrowing.jpg)
+
 ## 1. Las 3 reglas de oro de Ownership
 
 1. Cada valor en Rust tiene un único **dueño (*owner*)**.

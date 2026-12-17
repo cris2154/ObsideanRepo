@@ -3,8 +3,12 @@
 Guía de estudio de la **primera clase** para empezar con Rust con bases sólidas: desde crear tu primer proyecto con `cargo` hasta entender cómo el compilador garantiza memoria segura sin Garbage Collector.
 
 > 🎨 **Tablero visual en Excalidraw (importa los 4 documentos en vivo):** [[Clase-01-Mapa-de-Estudio.excalidraw]]
+> 🧪 **Ejercicios prácticos (5 retos con pista y solución):** [[Ejercicios-Clase-01.md]]
+> ➡️ **Siguiente clase:** [[../Seccion-02-Estructuras-y-Abstracciones/Clase-02-Estructuras-y-Abstracciones.md|Sección 2 · Estructuras y Abstracciones]]
 
 ## Ruta de la clase
+
+![Mapa visual de la Clase 1](img/clase-01-mapa.jpg)
 
 ```mermaid
 flowchart LR
@@ -32,7 +36,7 @@ flowchart LR
 
 ## Objetivos al terminar esta sesión
 
-- [ ] Crear, verificar y ejecutar un proyecto Rust usando `cargo`.
-- [ ] Elegir correctamente entre `let`, `let mut`, `const` y *shadowing*.
+- [x] Crear, verificar y ejecutar un proyecto Rust usando `cargo`.
+- [x] Elegir correctamente entre `let`, `let mut`, `const` y *shadowing*.
 - [ ] Explicar por qué un `String` se mueve (*move*) y cuándo pasar una referencia `&str` o `&mut String`.
 - [ ] Escribir funciones basadas en expresiones y resolver los 3 retos prácticos de la clase.
