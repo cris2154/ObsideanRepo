@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "c5cd8e048e8fe839",
+        "id": "57efb5af59909dca",
         "type": "tabs",
         "children": [
           {
-            "id": "03b1dcd77697d11e",
+            "id": "a84419900e3a0974",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,27 +22,13 @@
             }
           },
           {
-            "id": "ef0fb2da0ae2a0e7",
+            "id": "f98c19fb5e3c15eb",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "Rust/Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/img/04-formularios-validacion-tests.jpg"
-              },
-              "icon": "lucide-image",
-              "title": "04-formularios-validacion-tests"
-            }
-          },
-          {
-            "id": "ae9c02a83c1d420d",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Rust/Seccion-01-Fundamentos/Clase-01-Mapa-de-Estudio.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Clase-01-Mapa-de-Estudio.excalidraw"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
             }
           }
         ],
@@ -108,7 +94,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "e9dd6a3cfd4d79c0",
@@ -214,8 +201,24 @@
       "obsidian-excalidraw-plugin:Nuevo Bosquejo": false
     }
   },
-  "active": "ef0fb2da0ae2a0e7",
+  "active": "f98c19fb5e3c15eb",
   "lastOpenFiles": [
+    "Rust/Seccion-02-Estructuras-y-Abstracciones/Recursos-md/01-Structs-y-Metodos.md",
+    "Rust/Seccion-02-Estructuras-y-Abstracciones/Recursos-md/02-Enums-Pattern-Matching-y-Errores.md",
+    "Rust/Seccion-02-Estructuras-y-Abstracciones/Recursos-md/03-Colecciones-y-Slices.md",
+    "Rust/Seccion-02-Estructuras-y-Abstracciones/Recursos-md/04-Traits-Genericos-Modulos-y-Tests.md",
+    "Rust/Seccion-02-Estructuras-y-Abstracciones/Clase-02-Estructuras-y-Abstracciones.md",
+    "Rust/Seccion-03-Lifetimes-Iteradores-y-Smart-Pointers/Clase-03-Mapa-de-Estudio.excalidraw.md",
+    "Rust/Seccion-03-Lifetimes-Iteradores-y-Smart-Pointers/Recursos-md/04-Smart-Pointers-y-Memoria-Avanzada.md",
+    "Rust/Seccion-04-Concurrencia-y-Asincronia/Clase-04-Mapa-de-Estudio.excalidraw.md",
+    "Rust/Seccion-04-Concurrencia-y-Asincronia/Recursos-md/04-Errores-Profesionales-y-Testing-Integracion.md",
+    "Rust/Seccion-04-Concurrencia-y-Asincronia/Clase-04-Concurrencia-y-Asincronia.md",
+    "Rust/Seccion-01-Fundamentos/Clase-01-Fundamentos-de-Rust.md",
+    "PostgreSQL/Flujo-Copiar-Azure-a-Local-3.excalidraw.md",
+    "PostgreSQL/Copiar-base-de-Azure-a-local-3.md",
+    "notas/Estudias.md",
+    "Rust/Seccion-01-Fundamentos/Clase-01-Mapa-de-Estudio.excalidraw.md",
+    "Rust/Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/img/04-formularios-validacion-tests.jpg",
     "Rust/Seccion-13-WebAssembly-y-Aceleracion-Web/img/04-edge-cloudflare-workers.jpg",
     "Rust/Seccion-12-Proxies-Redes-y-Sistemas-Distribuidos/img/ejercicios-clase-12.jpg",
     "Rust/Seccion-12-Proxies-Redes-y-Sistemas-Distribuidos/img/clase-12-mapa.jpg",
@@ -232,26 +235,10 @@
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/img/04-proyecto-final-plataforma.jpg",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/img/03-integracion-end-to-end.jpg",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/img/02-motor-wasm-tiempo-real.jpg",
-    "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/img/01-workspace-fullstack.jpg",
-    "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/img/clase-15-mapa.jpg",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/Ejercicios-Clase-15.md",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/Recursos-md/04-Proyecto-Integrador-Final-Plataforma-Rust.md",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/Recursos-md/03-Integracion-Backend-Cloud-WebSockets-y-UI.md",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/Recursos-md/02-Motor-WASM-de-Analisis-en-Tiempo-Real.md",
-    "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/Recursos-md/01-Cargo-Workspace-FullStack-Compartido.md",
-    "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/Clase-15-Plataforma-FullStack-Cloud-WASM.md",
-    "README.md",
-    "Rust/Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Clase-14-Frontend-FullStack-Leptos-y-Dioxus.md",
-    "Rust/Seccion-13-WebAssembly-y-Aceleracion-Web/Clase-13-WebAssembly-y-Aceleracion-Web.md",
-    "Rust/Seccion-12-Proxies-Redes-y-Sistemas-Distribuidos/Ejercicios-Clase-12.md",
-    "Rust/Seccion-12-Proxies-Redes-y-Sistemas-Distribuidos/Recursos-md/01-Networking-TCP-HTTP2-y-Proxies-con-Pingora.md",
-    "Rust/Seccion-12-Proxies-Redes-y-Sistemas-Distribuidos/Recursos-md/02-Consistent-Hashing-y-Sharding.md",
-    "Rust/Seccion-09-Escritorio-Tauri-Produccion-y-Proyecto/Ejercicios-Clase-09.md",
-    "Rust/Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Ejercicios-Clase-14.md",
-    "Rust/Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Recursos-md/04-Estado-Formularios-y-Testing-Web-en-Rust.md",
-    "Rust/Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Recursos-md/03-SSR-Hydration-y-Server-Functions.md",
-    "Rust/Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Recursos-md/02-Interfaces-Multiplataforma-con-Dioxus.md",
-    "Rust/Seccion-14-Frontend-FullStack-Leptos-y-Dioxus/Recursos-md/01-Reactividad-Fina-en-Rust-con-Leptos.md",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/img",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM/Recursos-md",
     "Rust/Seccion-15-Plataforma-FullStack-Cloud-WASM",
